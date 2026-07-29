@@ -8,6 +8,8 @@ def validate_email(email: str) -> bool:
     return False
   if "." not in domain:
     return False
+  if email.count("@")!=1:
+    return False
   return True
 print(validate_email("test@gmail.com"))
 print(validate_email("testgmail.com"))
